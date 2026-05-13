@@ -19,7 +19,7 @@
 
 ```bash
 # 确保upstream分支存在
-# git remote add upstream https://github.com/tangly1024/NotionNext.git
+# git remote add upstream https://github.com/notionnext-org/NotionNext.git
 
 # 1. 切换战场
 git checkout main
