@@ -31,7 +31,7 @@ git fetch upstream --no-tags
 git reset --hard upstream/main
 
 # 4. 强制覆盖我的 GitHub 远程仓库 (让云端也变纯净)
-git push origin main --force
+git push origin main --force-with-lease
 
 ```
 
@@ -58,7 +58,7 @@ git rebase upstream/main
 
 # 5. 推送发布
 # 因为 rebase 改变了历史，必须用 force
-git push origin deploy --force
+git push origin deploy --force-with-lease
 
 ```
 
